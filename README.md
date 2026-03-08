@@ -1,4 +1,3 @@
-```markdown
 # User Service
 
 ## Overview
@@ -38,6 +37,7 @@ The service enforces domain invariants through **value objects**, **domain entit
 ## Architectural Principles
 
 This service follows the principles of **Clean Architecture**, separating concerns into distinct layers:
+
 ```
 
 Domain
@@ -371,4 +371,7 @@ This service prioritizes:
 - Service interoperability
 
 The architecture aims to support long-term maintainability and scalability in a distributed system environment.
+
+```
+
 ```
